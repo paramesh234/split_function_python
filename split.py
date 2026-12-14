@@ -1,3 +1,4 @@
+#Convert Decimal to Binary and Count the Number of 1s.
 dec=11
 bi=0
 n=1
